@@ -16,8 +16,8 @@ app = Flask(__name__)
 # 配置区域 - 部署时替换为你的真实信息
 # ============================================================
 CONFIG = {
-    "apple_id": os.environ.get("ICLOUD_APPLE_ID", "你的AppleID@邮箱.com"),
-    "app_password": os.environ.get("ICLOUD_APP_PASSWORD", "xxxx-xxxx-xxxx-xxxx"),
+    "apple_id": os.environ.get("ICLOUD_APPLE_ID", "407251311@qq.com"),
+    "app_password": os.environ.get("ICLOUD_APP_PASSWORD", "gilu-jlqi-ndet-eala"),
     "api_key": os.environ.get("API_KEY", "change-me-to-a-random-string"),
     "sync_interval": int(os.environ.get("SYNC_INTERVAL", "60")),  # 缓存有效期（秒）
 }
