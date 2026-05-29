@@ -18,7 +18,7 @@ app = Flask(__name__)
 CONFIG = {
     "apple_id": os.environ.get("ICLOUD_APPLE_ID", "407251311@qq.com"),
     "app_password": os.environ.get("ICLOUD_APP_PASSWORD", "gilu-jlqi-ndet-eala"),
-    "api_key": os.environ.get("API_KEY", "change-me-to-a-random-string"),
+    "api_key": os.environ.get("API_KEY", "ct2026sync"),
     "sync_interval": int(os.environ.get("SYNC_INTERVAL", "60")),  # 缓存有效期（秒）
 }
 
